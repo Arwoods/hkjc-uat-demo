@@ -1,0 +1,9 @@
+<BetSlip>
+    <BetID>HR-20261209-0004</BetID>
+    <Channel>eWin</Channel>
+    <ProductType>HR</ProductType>
+    <UnitStake>10</UnitStake>
+    <MeetingDate>2026-12-09</MeetingDate>
+    <!-- Intentionally broken closing tag -->
+    <Venue>ST</Venue>
+</BetSlip_BROKEN>

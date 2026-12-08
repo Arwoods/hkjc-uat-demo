@@ -1,0 +1,25 @@
+<RaceCard>
+    <MeetingDate>2026-12-09</MeetingDate>
+    <Venue>HV</Venue>
+    <RaceNo>4</RaceNo>
+    <Runners>
+        <Runner>
+            <HorseNo>1</HorseNo>
+            <HorseName>GOLDEN SIXTY</HorseName>
+            <Status>RUN</Status>
+            <WinOdds>2.4</WinOdds>
+        </Runner>
+        <Runner>
+            <HorseNo>2</HorseNo>
+            <HorseName>ROMANTIC WARRIOR</HorseName>
+            <Status>RUN</Status>
+            <WinOdds>3.1</WinOdds>
+        </Runner>
+        <Runner>
+            <HorseNo>3</HorseNo>
+            <HorseName>LUCKY SWEYNESSE</HorseName>
+            <Status>SCR</Status>
+            <WinOdds>SCR</WinOdds>
+        </Runner>
+    </Runners>
+</RaceCard>

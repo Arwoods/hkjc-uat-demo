@@ -1,0 +1,16 @@
+<BetSlip>
+    <BetID>MK6-20261209-0001</BetID>
+    <Channel>eWin</Channel>
+    <ProductType>MK6</ProductType>
+    <UnitStake>10</UnitStake>
+    <DrawNo>26/135</DrawNo>
+    <EntryType>Single</EntryType>
+    <Numbers>
+        <Num>4</Num>
+        <Num>12</Num>
+        <Num>19</Num>
+        <Num>28</Num>
+        <Num>35</Num>
+        <Num>47</Num>
+    </Numbers>
+</BetSlip>

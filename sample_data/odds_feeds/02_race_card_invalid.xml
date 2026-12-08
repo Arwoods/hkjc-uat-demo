@@ -1,0 +1,27 @@
+<RaceCard>
+    <MeetingDate>2026-12-09</MeetingDate>
+    <Venue>HV</Venue>
+    <RaceNo>4</RaceNo>
+    <Runners>
+        <Runner>
+            <HorseNo>1</HorseNo>
+            <HorseName>GOLDEN SIXTY</HorseName>
+            <Status>RUN</Status>
+            <WinOdds>2.4</WinOdds>
+        </Runner>
+        <!-- Defect 1: Duplicate HorseNo 1 -->
+        <Runner>
+            <HorseNo>1</HorseNo>
+            <HorseName>DUPLICATE HORSE</HorseName>
+            <Status>RUN</Status>
+            <WinOdds>5.5</WinOdds>
+        </Runner>
+        <!-- Defect 2: Scratched horse still broadcasting live odds -->
+        <Runner>
+            <HorseNo>3</HorseNo>
+            <HorseName>LUCKY SWEYNESSE</HorseName>
+            <Status>SCR</Status>
+            <WinOdds>4.8</WinOdds>
+        </Runner>
+    </Runners>
+</RaceCard>

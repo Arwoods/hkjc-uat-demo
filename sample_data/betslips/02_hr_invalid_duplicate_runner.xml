@@ -1,0 +1,15 @@
+<BetSlip>
+    <BetID>HR-20261209-0002</BetID>
+    <Channel>OCBB</Channel>
+    <ProductType>HR</ProductType>
+    <UnitStake>10</UnitStake>
+    <MeetingDate>2026-12-09</MeetingDate>
+    <Venue>HV</Venue>
+    <RaceNo>4</RaceNo>
+    <PoolCode>QIN</PoolCode>
+    <FlexiBet>false</FlexiBet>
+    <Runners>
+        <HorseNo>3</HorseNo>
+        <HorseNo>3</HorseNo>
+    </Runners>
+</BetSlip>

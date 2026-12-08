@@ -1,0 +1,11 @@
+<BetSlip>
+    <BetID>FB-20261209-0002</BetID>
+    <Channel>eWin</Channel>
+    <ProductType>FB</ProductType>
+    <!-- HKJC Handicap (HDC) minimum unit stake is $200 -->
+    <UnitStake>100</UnitStake>
+    <MatchID>FB-20261209-ARS-LIV</MatchID>
+    <MarketCode>HDC</MarketCode>
+    <Selection>Home -0.5</Selection>
+    <LockedOdds>1.92</LockedOdds>
+</BetSlip>
